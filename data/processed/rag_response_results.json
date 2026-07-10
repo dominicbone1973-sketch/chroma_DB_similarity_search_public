@@ -1,0 +1,60 @@
+{
+    "stage": "008_simple_rag_response",
+    "query": "I like English and Biology",
+    "top_k": 5,
+    "min_similarity": 0.3,
+    "response_type": "template_based_rag_response",
+    "answer_mode": "multi_course_recommendation",
+    "uses_external_llm": false,
+    "raw_retrieved_context_count": 2,
+    "used_context_count": 2,
+    "excluded_context_count": 0,
+    "answer": "Your question points to more than one course area.\n\nBased on the retrieved course catalog context, the main matching courses are:\n\n1. Biology 101 (SCI-101)\n   Department: Science\n   Grade Level: 9-10\n   Similarity Score: 0.4399\n   Match Quality: moderate\n   Why it fits: Introduces cells, genetics, ecosystems, scientific investigation, and how living organisms interact with their environments.\n   Recommended for: Students interested in life science, health, plants, animals, or environmental topics.\n\n2. English Composition (ENG-101)\n   Department: English\n   Grade Level: 9-12\n   Similarity Score: 0.3544\n   Match Quality: weak\n   Why it fits: Develops essay writing, grammar, reading comprehension, research skills, citations, and persuasive communication.\n   Recommended for: Students who want to improve writing, reading, academic communication, or research skills.\n\nRecommendation summary:\nThese courses should be reviewed together because the query matches multiple relevant course areas.\nThe response keeps relevant retrieved courses in the main answer and filters weak broad-word matches when needed.",
+    "used_context": [
+        {
+            "rank": 1,
+            "course_id": "SCI-101",
+            "course_title": "Biology 101",
+            "department": "Science",
+            "grade_level": "9-10",
+            "similarity_score": 0.4399,
+            "match_quality": "moderate",
+            "supporting_context": "Course Title: Biology 101\nDepartment: Science\nGrade Level: 9-10\nDescription: Introduces cells, genetics, ecosystems, scientific investigation, and how living organisms interact with their environments.\nLearning Outcomes: Identify cell structures; explain basic genetics; describe ecosystem relationships; practice evidence-based lab observations.\nKeywords: biology, cells, genetics, ecosystems, organisms, lab science\nRecommended For: Students interested in life science, health, plants, animals, or environmental topics.",
+            "original_rank": 1
+        },
+        {
+            "rank": 2,
+            "course_id": "ENG-101",
+            "course_title": "English Composition",
+            "department": "English",
+            "grade_level": "9-12",
+            "similarity_score": 0.3544,
+            "match_quality": "weak",
+            "supporting_context": "Course Title: English Composition\nDepartment: English\nGrade Level: 9-12\nDescription: Develops essay writing, grammar, reading comprehension, research skills, citations, and persuasive communication.\nLearning Outcomes: Write structured essays; revise drafts; cite sources; analyze texts; communicate arguments clearly.\nKeywords: writing, essays, grammar, reading, citations, research, communication\nRecommended For: Students who want to improve writing, reading, academic communication, or research skills.",
+            "original_rank": 2
+        }
+    ],
+    "excluded_context": [],
+    "raw_retrieved_context": [
+        {
+            "rank": 1,
+            "course_id": "SCI-101",
+            "course_title": "Biology 101",
+            "department": "Science",
+            "grade_level": "9-10",
+            "similarity_score": 0.4399,
+            "match_quality": "moderate",
+            "supporting_context": "Course Title: Biology 101\nDepartment: Science\nGrade Level: 9-10\nDescription: Introduces cells, genetics, ecosystems, scientific investigation, and how living organisms interact with their environments.\nLearning Outcomes: Identify cell structures; explain basic genetics; describe ecosystem relationships; practice evidence-based lab observations.\nKeywords: biology, cells, genetics, ecosystems, organisms, lab science\nRecommended For: Students interested in life science, health, plants, animals, or environmental topics."
+        },
+        {
+            "rank": 2,
+            "course_id": "ENG-101",
+            "course_title": "English Composition",
+            "department": "English",
+            "grade_level": "9-12",
+            "similarity_score": 0.3544,
+            "match_quality": "weak",
+            "supporting_context": "Course Title: English Composition\nDepartment: English\nGrade Level: 9-12\nDescription: Develops essay writing, grammar, reading comprehension, research skills, citations, and persuasive communication.\nLearning Outcomes: Write structured essays; revise drafts; cite sources; analyze texts; communicate arguments clearly.\nKeywords: writing, essays, grammar, reading, citations, research, communication\nRecommended For: Students who want to improve writing, reading, academic communication, or research skills."
+        }
+    ]
+}

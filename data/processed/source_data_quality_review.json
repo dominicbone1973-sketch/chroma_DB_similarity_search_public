@@ -1,0 +1,65 @@
+{
+    "stage": "002_source_data_quality_review",
+    "project": "ChromaDB Course Catalog Similarity Search",
+    "purpose": "Review raw school course catalog source files before ingestion, embedding, ChromaDB collection creation, and similarity search.",
+    "source_files": {
+        "xlsx": {
+            "file_summary": {
+                "file_name": "school_course_catalog_synthetic.xlsx",
+                "file_path": "C:\\Users\\domin\\Documents\\Python Projects\\chroma_DB_similarity_search\\data\\source\\school_course_catalog_synthetic.xlsx",
+                "exists": true,
+                "size_kb": 9.2
+            },
+            "status": "ready_for_stage_3",
+            "worksheet_name": "Course Catalog",
+            "total_rows_including_header": 13,
+            "course_record_count": 12,
+            "raw_headers": [
+                "course_id",
+                "course_title",
+                "department",
+                "grade_level",
+                "description",
+                "learning_outcomes",
+                "keywords",
+                "recommended_for",
+                "data_quality_note",
+                "last_reviewed"
+            ],
+            "normalized_headers": [
+                "course_id",
+                "course_title",
+                "department",
+                "grade_level",
+                "description",
+                "learning_outcomes",
+                "keywords",
+                "recommended_for",
+                "data_quality_note",
+                "last_reviewed"
+            ],
+            "missing_expected_fields": [],
+            "empty_row_count": 0,
+            "issues": []
+        },
+        "pdf": {
+            "file_summary": {
+                "file_name": "school_course_catalog_synthetic.pdf",
+                "file_path": "C:\\Users\\domin\\Documents\\Python Projects\\chroma_DB_similarity_search\\data\\source\\school_course_catalog_synthetic.pdf",
+                "exists": true,
+                "size_kb": 9.84
+            },
+            "status": "ready_for_future_pdf_stage",
+            "page_count": 4,
+            "extracted_text_character_count": 9663,
+            "text_preview": "Synthetic school course catalog for ChromaDB similarity search and RAG demo\nPage 1\n School Course Catalog - Synthetic Source Document\nThis PDF mirrors the structured XLSX course catalog and provides a simple document-style source for testing a basic ChromaDB\nsimilarity search and RAG workflow.\nPrinciple\nProject Use\nData quality\nClear, consistent course records improve retrieval quality before embeddings or vector search are\napplied.\nSource scope\nOnly two source formats are used: XLSX for structu",
+            "issues": []
+        }
+    },
+    "data_quality_decision": {
+        "primary_source": "school_course_catalog_synthetic.xlsx",
+        "secondary_source": "school_course_catalog_synthetic.pdf",
+        "reason": "The XLSX file provides structured course records for the first ingestion stage. The PDF file provides a realistic document-style source for a later ingestion stage.",
+        "target_collection_name": "course_catalog"
+    }
+}

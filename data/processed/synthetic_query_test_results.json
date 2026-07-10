@@ -1,0 +1,296 @@
+{
+    "stage": "009_synthetic_query_testing",
+    "test_phase": "baseline_before_refactor",
+    "test_count": 10,
+    "passed_count": 10,
+    "failed_count": 0,
+    "all_tests_passed": true,
+    "results": [
+        {
+            "test_id": "focused_english",
+            "query": "I need help with essays, grammar, and citations.",
+            "top_k": 5,
+            "min_similarity": 0.3,
+            "passed": true,
+            "notes": "Focused English writing query should return English Composition.",
+            "expected_course_ids": [
+                "ENG-101"
+            ],
+            "expected_not_used_course_ids": [],
+            "raw_course_ids": [
+                "ENG-101",
+                "HIST-101"
+            ],
+            "used_course_ids": [
+                "ENG-101"
+            ],
+            "excluded_course_ids": [
+                "HIST-101"
+            ],
+            "raw_retrieved_context_count": 2,
+            "used_context_count": 1,
+            "excluded_context_count": 1,
+            "answer_preview": "Based on your question, the strongest course recommendation is English Composition (ENG-101).\n\nThis course is in the English department and is listed for grade level 9-12.\n\nWhy this course fits:\n- Develops essay writing, grammar, reading comprehension, research skills, citations, and persuasive communication.\n- Recommended for: Students who want to improve writing, reading, academic communication, or research skills."
+        },
+        {
+            "test_id": "mixed_english_biology",
+            "query": "I like English and Biology.",
+            "top_k": 5,
+            "min_similarity": 0.3,
+            "passed": true,
+            "notes": "Mixed-interest query should keep both English and Biology as main recommendations.",
+            "expected_course_ids": [
+                "ENG-101",
+                "SCI-101"
+            ],
+            "expected_not_used_course_ids": [],
+            "raw_course_ids": [
+                "SCI-101",
+                "ENG-101"
+            ],
+            "used_course_ids": [
+                "SCI-101",
+                "ENG-101"
+            ],
+            "excluded_course_ids": [],
+            "raw_retrieved_context_count": 2,
+            "used_context_count": 2,
+            "excluded_context_count": 0,
+            "answer_preview": "Your question points to more than one course area.\n\nBased on the retrieved course catalog context, the main matching courses are:\n\n1. Biology 101 (SCI-101)\n   Department: Science\n   Grade Level: 9-10\n   Similarity Score: 0.4367\n   Match Quality: moderate\n   Why it fits: Introduces cells, genetics, ecosystems, scientific investigation, and how living organisms interact with their environments.\n   Recommended for: Students interested in life science, health, plants, animals, or environmental topics.\n\n2. English Composition (ENG-101)\n   Department: English\n   Grade Level: 9-12\n   Similarity Score"
+        },
+        {
+            "test_id": "biology_environment_no_computer_science",
+            "query": "I like biology and environmental science.",
+            "top_k": 5,
+            "min_similarity": 0.3,
+            "passed": true,
+            "notes": "Biology/environment query should not use Computer Science just because of the word science.",
+            "expected_course_ids": [
+                "SCI-101",
+                "SCI-205"
+            ],
+            "expected_not_used_course_ids": [
+                "CS-101"
+            ],
+            "raw_course_ids": [
+                "SCI-101",
+                "SCI-205",
+                "CS-101"
+            ],
+            "used_course_ids": [
+                "SCI-101",
+                "SCI-205"
+            ],
+            "excluded_course_ids": [
+                "CS-101"
+            ],
+            "raw_retrieved_context_count": 3,
+            "used_context_count": 2,
+            "excluded_context_count": 1,
+            "answer_preview": "Your question points to more than one course area.\n\nBased on the retrieved course catalog context, the main matching courses are:\n\n1. Biology 101 (SCI-101)\n   Department: Science\n   Grade Level: 9-10\n   Similarity Score: 0.5537\n   Match Quality: strong\n   Why it fits: Introduces cells, genetics, ecosystems, scientific investigation, and how living organisms interact with their environments.\n   Recommended for: Students interested in life science, health, plants, animals, or environmental topics.\n\n2. Environmental Science (SCI-205)\n   Department: Science\n   Grade Level: 10-12\n   Similarity Scor"
+        },
+        {
+            "test_id": "focused_computer_science",
+            "query": "I want to learn coding, debugging, algorithms, and apps.",
+            "top_k": 5,
+            "min_similarity": 0.3,
+            "passed": true,
+            "notes": "Coding query should return Computer Science Basics.",
+            "expected_course_ids": [
+                "CS-101"
+            ],
+            "expected_not_used_course_ids": [],
+            "raw_course_ids": [
+                "CS-101",
+                "MATH-101",
+                "MEDIA-101",
+                "ART-101",
+                "CAREER-101"
+            ],
+            "used_course_ids": [
+                "CS-101",
+                "MATH-101",
+                "MEDIA-101"
+            ],
+            "excluded_course_ids": [
+                "ART-101",
+                "CAREER-101"
+            ],
+            "raw_retrieved_context_count": 5,
+            "used_context_count": 3,
+            "excluded_context_count": 2,
+            "answer_preview": "Your question points to more than one course area.\n\nBased on the retrieved course catalog context, the main matching courses are:\n\n1. Computer Science Basics (CS-101)\n   Department: Technology\n   Grade Level: 9-12\n   Similarity Score: 0.6873\n   Match Quality: strong\n   Why it fits: Introduces programming concepts, algorithms, debugging, data, logic, and simple applications using beginner-friendly code.\n   Recommended for: Students interested in coding, apps, software, robotics, or technology careers.\n\n2. Algebra Foundations (MATH-101)\n   Department: Mathematics\n   Grade Level: 8-10\n   Similari"
+        },
+        {
+            "test_id": "focused_environmental_science",
+            "query": "I want to learn about ecosystems, climate, conservation, and pollution.",
+            "top_k": 5,
+            "min_similarity": 0.3,
+            "passed": true,
+            "notes": "Environment query should return Environmental Science.",
+            "expected_course_ids": [
+                "SCI-205"
+            ],
+            "expected_not_used_course_ids": [],
+            "raw_course_ids": [
+                "SCI-205",
+                "SCI-101",
+                "HIST-101",
+                "CS-101"
+            ],
+            "used_course_ids": [
+                "SCI-205",
+                "SCI-101"
+            ],
+            "excluded_course_ids": [
+                "HIST-101",
+                "CS-101"
+            ],
+            "raw_retrieved_context_count": 4,
+            "used_context_count": 2,
+            "excluded_context_count": 2,
+            "answer_preview": "Your question points to more than one course area.\n\nBased on the retrieved course catalog context, the main matching courses are:\n\n1. Environmental Science (SCI-205)\n   Department: Science\n   Grade Level: 10-12\n   Similarity Score: 0.7078\n   Match Quality: strong\n   Why it fits: Studies ecosystems, climate, conservation, sustainability, natural resources, pollution, and human impact on the environment.\n   Recommended for: Students interested in nature, climate, sustainability, biology, or community problem solving.\n\n2. Biology 101 (SCI-101)\n   Department: Science\n   Grade Level: 9-10\n   Simila"
+        },
+        {
+            "test_id": "focused_statistics",
+            "query": "I want to learn about statistics, charts, data, and probability.",
+            "top_k": 5,
+            "min_similarity": 0.3,
+            "passed": true,
+            "notes": "Data and probability query should return Statistics and Data Literacy.",
+            "expected_course_ids": [
+                "MATH-205"
+            ],
+            "expected_not_used_course_ids": [],
+            "raw_course_ids": [
+                "MATH-205",
+                "MATH-101",
+                "CS-101",
+                "SCI-101",
+                "SCI-205"
+            ],
+            "used_course_ids": [
+                "MATH-205",
+                "MATH-101",
+                "CS-101",
+                "SCI-205"
+            ],
+            "excluded_course_ids": [
+                "SCI-101"
+            ],
+            "raw_retrieved_context_count": 5,
+            "used_context_count": 4,
+            "excluded_context_count": 1,
+            "answer_preview": "Your question points to more than one course area.\n\nBased on the retrieved course catalog context, the main matching courses are:\n\n1. Statistics and Data Literacy (MATH-205)\n   Department: Mathematics\n   Grade Level: 10-12\n   Similarity Score: 0.7129\n   Match Quality: strong\n   Why it fits: Introduces data collection, charts, averages, probability, bias, interpretation, and evidence-based decision making.\n   Recommended for: Students interested in data, research, business, science, sports analytics, or decision making.\n\n2. Algebra Foundations (MATH-101)\n   Department: Mathematics\n   Grade Leve"
+        },
+        {
+            "test_id": "focused_business",
+            "query": "I am interested in business, money, entrepreneurship, and starting a company.",
+            "top_k": 5,
+            "min_similarity": 0.3,
+            "passed": true,
+            "notes": "Business query should return Business Studies.",
+            "expected_course_ids": [
+                "BUS-101"
+            ],
+            "expected_not_used_course_ids": [],
+            "raw_course_ids": [
+                "BUS-101"
+            ],
+            "used_course_ids": [
+                "BUS-101"
+            ],
+            "excluded_course_ids": [],
+            "raw_retrieved_context_count": 1,
+            "used_context_count": 1,
+            "excluded_context_count": 0,
+            "answer_preview": "Based on your question, the strongest course recommendation is Business Studies (BUS-101).\n\nThis course is in the Business department and is listed for grade level 10-12.\n\nWhy this course fits:\n- Introduces entrepreneurship, marketing, finance, budgeting, customer needs, business planning, and workplace communication.\n- Recommended for: Students interested in starting a business, marketing, finance, leadership, or practical career skills."
+        },
+        {
+            "test_id": "focused_health",
+            "query": "I want to learn about nutrition, exercise, wellness, and health careers.",
+            "top_k": 5,
+            "min_similarity": 0.3,
+            "passed": true,
+            "notes": "Health and wellness query should return Health Science.",
+            "expected_course_ids": [
+                "HEALTH-101"
+            ],
+            "expected_not_used_course_ids": [],
+            "raw_course_ids": [
+                "HEALTH-101",
+                "CAREER-101",
+                "BUS-101"
+            ],
+            "used_course_ids": [
+                "HEALTH-101"
+            ],
+            "excluded_course_ids": [
+                "CAREER-101",
+                "BUS-101"
+            ],
+            "raw_retrieved_context_count": 3,
+            "used_context_count": 1,
+            "excluded_context_count": 2,
+            "answer_preview": "Based on your question, the strongest course recommendation is Health Science (HEALTH-101).\n\nThis course is in the Health department and is listed for grade level 9-12.\n\nWhy this course fits:\n- Covers wellness, nutrition, anatomy basics, mental health, fitness, disease prevention, and responsible health decisions.\n- Recommended for: Students interested in medicine, wellness, sports science, public health, or personal health decisions."
+        },
+        {
+            "test_id": "focused_art",
+            "query": "I like drawing, design, creativity, and visual projects.",
+            "top_k": 5,
+            "min_similarity": 0.3,
+            "passed": true,
+            "notes": "Creative visual query should return Art and Design.",
+            "expected_course_ids": [
+                "ART-101"
+            ],
+            "expected_not_used_course_ids": [],
+            "raw_course_ids": [
+                "ART-101",
+                "MEDIA-101",
+                "ENG-101"
+            ],
+            "used_course_ids": [
+                "ART-101",
+                "MEDIA-101"
+            ],
+            "excluded_course_ids": [
+                "ENG-101"
+            ],
+            "raw_retrieved_context_count": 3,
+            "used_context_count": 2,
+            "excluded_context_count": 1,
+            "answer_preview": "Your question points to more than one course area.\n\nBased on the retrieved course catalog context, the main matching courses are:\n\n1. Art and Design (ART-101)\n   Department: Arts\n   Grade Level: 9-12\n   Similarity Score: 0.5774\n   Match Quality: strong\n   Why it fits: Introduces drawing, color theory, visual composition, design principles, creativity, critique, and portfolio development.\n   Recommended for: Students interested in creative expression, illustration, design, media, or visual storytelling.\n\n2. Digital Media Production (MEDIA-101)\n   Department: Technology\n   Grade Level: 9-12\n   S"
+        },
+        {
+            "test_id": "focused_history",
+            "query": "I want to learn about civilizations, revolutions, culture, and global events.",
+            "top_k": 5,
+            "min_similarity": 0.3,
+            "passed": true,
+            "notes": "History query should return World History.",
+            "expected_course_ids": [
+                "HIST-101"
+            ],
+            "expected_not_used_course_ids": [],
+            "raw_course_ids": [
+                "HIST-101",
+                "SCI-205",
+                "MATH-101",
+                "CS-101"
+            ],
+            "used_course_ids": [
+                "HIST-101"
+            ],
+            "excluded_course_ids": [
+                "SCI-205",
+                "MATH-101",
+                "CS-101"
+            ],
+            "raw_retrieved_context_count": 4,
+            "used_context_count": 1,
+            "excluded_context_count": 3,
+            "answer_preview": "Based on your question, the strongest course recommendation is World History (HIST-101).\n\nThis course is in the Social Studies department and is listed for grade level 9-12.\n\nWhy this course fits:\n- Explores ancient civilizations, global cultures, revolutions, migration, trade, conflict, and historical change over time.\n- Recommended for: Students interested in society, culture, politics, geography, or global events."
+        }
+    ]
+}

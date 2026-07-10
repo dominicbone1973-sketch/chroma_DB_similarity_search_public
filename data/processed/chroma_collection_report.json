@@ -1,0 +1,19 @@
+{
+    "stage": "006_chromadb_collection_setup",
+    "collection_name": "course_catalog",
+    "chroma_db_dir": "C:\\Users\\domin\\Documents\\Python Projects\\chroma_DB_similarity_search\\chroma_db",
+    "source_chunks_file": "C:\\Users\\domin\\Documents\\Python Projects\\chroma_DB_similarity_search\\data\\processed\\course_catalog_chunks.json",
+    "document_count": 12,
+    "chunk_count_loaded": 12,
+    "similarity_space": "cosine",
+    "index_type": "hnsw",
+    "metadata_fields": [
+        "course_id",
+        "course_title",
+        "department",
+        "grade_level",
+        "source_type",
+        "record_type",
+        "similarity_space"
+    ]
+}

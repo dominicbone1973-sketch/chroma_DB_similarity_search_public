@@ -1,0 +1,12 @@
+flowchart LR
+    A["Source Data\nXLSX primary + PDF secondary"] --> B["Quality Review\nCheck structure and fields"]
+    B --> C["Ingest + Chunk\nLoad records and create course chunks"]
+    C --> D["ChromaDB Store\ncourse_catalog\nHNSW + cosine similarity"]
+    E["Student Query\nNatural language interests"] --> F["Similarity Search\nEmbed query and retrieve ranked matches"]
+    D --> F
+    F --> G["Context Filter\nRemove weak broad-word matches"]
+    G --> H["Answer Builder\nTemplate-based recommendation"]
+    H --> I["Portfolio Output\nCourse recommendation + JSON report"]
+    J["Synthetic Tests\n10 student-style tests"] --> K["Run RAG Pipeline\nSame search, filter, answer logic"]
+    K --> L["Regression Check\nExpected used/excluded courses"]
+    L --> M["Validation Report\n10/10 tests passed"]

@@ -1,0 +1,6 @@
+﻿ChromaDB is a vector database designed for storing and querying embeddings.
+Similarity search compares the meaning of text instead of matching exact keywords.
+This project demonstrates how to create a lightweight local vector database.
+Python is used to load documents, store them in ChromaDB, and query related content.
+Portfolio-ready AI projects should be simple, reproducible, and easy to explain.
+Vector databases are useful in RAG systems because they retrieve relevant context for language models.

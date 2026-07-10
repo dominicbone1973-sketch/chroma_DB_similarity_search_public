@@ -1,0 +1,47 @@
+{
+    "stage": "007_embeddings_and_hnsw_similarity_search",
+    "collection_name": "course_catalog",
+    "chroma_db_dir": "C:\\Users\\domin\\Documents\\Python Projects\\chroma_DB_similarity_search\\chroma_db",
+    "query": "I like English and Biology",
+    "top_k": 5,
+    "min_similarity": 0.3,
+    "similarity_space": "cosine",
+    "index_type": "hnsw",
+    "result_count": 2,
+    "results": [
+        {
+            "rank": 1,
+            "id": "course_sci_101",
+            "distance": 0.5601,
+            "similarity_score": 0.4399,
+            "match_quality": "moderate",
+            "metadata": {
+                "department": "Science",
+                "record_type": "course_catalog",
+                "course_title": "Biology 101",
+                "grade_level": "9-10",
+                "source_type": "xlsx",
+                "course_id": "SCI-101",
+                "similarity_space": "cosine"
+            },
+            "document": "Course Title: Biology 101\nDepartment: Science\nGrade Level: 9-10\nDescription: Introduces cells, genetics, ecosystems, scientific investigation, and how living organisms interact with their environments.\nLearning Outcomes: Identify cell structures; explain basic genetics; describe ecosystem relationships; practice evidence-based lab observations.\nKeywords: biology, cells, genetics, ecosystems, organisms, lab science\nRecommended For: Students interested in life science, health, plants, animals, or environmental topics."
+        },
+        {
+            "rank": 2,
+            "id": "course_eng_101",
+            "distance": 0.6456,
+            "similarity_score": 0.3544,
+            "match_quality": "weak",
+            "metadata": {
+                "similarity_space": "cosine",
+                "source_type": "xlsx",
+                "record_type": "course_catalog",
+                "course_id": "ENG-101",
+                "course_title": "English Composition",
+                "department": "English",
+                "grade_level": "9-12"
+            },
+            "document": "Course Title: English Composition\nDepartment: English\nGrade Level: 9-12\nDescription: Develops essay writing, grammar, reading comprehension, research skills, citations, and persuasive communication.\nLearning Outcomes: Write structured essays; revise drafts; cite sources; analyze texts; communicate arguments clearly.\nKeywords: writing, essays, grammar, reading, citations, research, communication\nRecommended For: Students who want to improve writing, reading, academic communication, or research skills."
+        }
+    ]
+}
